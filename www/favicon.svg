@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#F4C9A0"/>
+      <stop offset="100%" stop-color="#8EC5E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="7" fill="url(#sky)"/>
+  <!-- plump apricot body, centered in the maskable 80% -->
+  <circle cx="15" cy="16.5" r="7.6" fill="#E8894A"/>
+  <ellipse cx="15.4" cy="19.2" rx="4.8" ry="3.8" fill="#F7E8D0"/>
+  <ellipse cx="11.6" cy="16.6" rx="3.1" ry="2.2" fill="#D06A2E" transform="rotate(-22 11.6 16.6)"/>
+  <!-- coral beak facing right -->
+  <polygon points="22.2,15.2 27.6,16.8 22.2,18.5" fill="#E07060"/>
+  <circle cx="18.1" cy="14.2" r="1.35" fill="#1A1714"/>
+  <circle cx="18.5" cy="13.85" r="0.4" fill="#F7E8D0"/>
+</svg>

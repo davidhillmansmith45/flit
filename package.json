@@ -1,0 +1,16 @@
+{
+  "name": "flit",
+  "version": "1.0.0",
+  "description": "FLIT — tap to fly, thread the stone pillars",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static web assets in www/'",
+    "sync": "npx cap sync",
+    "open:android": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.9",
+    "@capacitor/cli": "^7.6.9",
+    "@capacitor/core": "^7.6.9"
+  }
+}

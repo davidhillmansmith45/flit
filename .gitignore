@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Capacitor / build
+dist/
+.capacitor/
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/.idea/
+android/*.iml
+android/app/*.iml
+android/captures/
+android/.cxx/
+android/app/.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores / secrets — never commit
+*.jks
+*.keystore
+*.p12
+keystore.properties
+google-services.json
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs / env
+*.log
+.env
+.env.*
+npm-debug.log*

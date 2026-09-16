@@ -1,0 +1,11 @@
+{
+  "appId": "com.flit.game",
+  "appName": "FLIT",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
